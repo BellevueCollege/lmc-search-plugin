@@ -1,15 +1,15 @@
-<form id="lmc-search-form" name="searchForm" method="get" target="_self" action="https://sbctc-bellevuecollege.primo.exlibrisgroup.com/discovery/search?" enctype="application/x-www-form-urlencoded; charset=utf-8">
-	<!-- // New URL https://sbctc-bellevuecollege.primo.exlibrisgroup.com/discovery/search?vid=01STATEWA_BELCC:BELLEVUE&sortby=rank -->
+<form id="lmc-search-form" name="searchForm" method="get" target="_self" action="https://sbctc-bellevuecollege.primo.exlibrisgroup.com/nde/search?" enctype="application/x-www-form-urlencoded; charset=utf-8">
 	<!-- Customizable Parameters -->
-	<input type="hidden" name="vid" value="01STATEWA_BELCC:BELLEVUE">
-	<input type="hidden" name="institution" value="01STATEWA_BELCC"> 
+	<input type="hidden" name="vid" value="01STATEWA_BELCC:BELLEVUE_NDE">
 	<input type="hidden" name="search_scope" value="MyInst_and_CI" id="primo_peram_search_scope">
 
 	<input type="hidden" name="tab" value="Everything" id="primo_peram_tab">
-	<input type="hidden" name="mode" value="basic" id="primo_peram_mode">
-	
+	<input type="hidden" name="lang" id="lang" value="en">
+	<input type="hidden" name="pcAvailability" id="pcAvailability" value="false">
+	<input type="hidden" name="searchInFulltext" id="searchInFulltext" value="false">
+
 	<!-- Fixed parameters -->
-	<input type="hidden" name="query" id="primoQuery">
+	<input type="hidden" name="query" id="primoQuery" value="any,contains,">
 
 	<div class="card text-bg-primary rounded-2">
 		<h2 class="card-header h5">
@@ -26,4 +26,3 @@
 		</div>
 	</div>
 </form>
-
