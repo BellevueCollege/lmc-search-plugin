@@ -1,3 +1,6 @@
+<?php
+defined( 'ABSPATH' ) || exit;
+?>
 <form id="lmc-search-form" name="searchForm" method="get" target="_self" action="https://sbctc-bellevuecollege.primo.exlibrisgroup.com/nde/search?" enctype="application/x-www-form-urlencoded; charset=utf-8">
 	<!-- Customizable Parameters -->
 	<input type="hidden" name="vid" value="01STATEWA_BELCC:BELLEVUE_NDE">

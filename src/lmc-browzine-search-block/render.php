@@ -1,3 +1,6 @@
+<?php
+defined( 'ABSPATH' ) || exit;
+?>
 <form id="lmc-browzine-search-form" name="browzineSearchForm" method="get" action="https://browzine.com/libraries/3605/subjects">
 
 	<div class="card text-bg-primary rounded-2">
