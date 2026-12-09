@@ -12,8 +12,6 @@ defined( 'ABSPATH' ) || exit;
 	<input type="hidden" name="searchInFulltext" id="searchInFulltext" value="false">
 
 	<!-- Fixed parameters -->
-	<input type="hidden" name="query" id="primoQuery" value="any,contains,">
-
 	<div class="card text-bg-primary rounded-2">
 		<h2 class="card-header h5">
 			<label for="primoQueryTemp"><?php echo esc_html( $attributes['headerText'] ?? "" ); ?></label>
@@ -23,7 +21,7 @@ defined( 'ABSPATH' ) || exit;
 			<p id="lmc-search-help-text"><?php echo esc_html( $attributes['helpText'] ?? "" ); ?></p>
 			<?php endif; ?>
 			<div class="input-group">
-				<input type="text" id="primoQueryTemp" value="" class="form-control" maxlength="400" <?php if ( ! empty( $attributes['helpText'] ) ) : ?> aria-describedby="lmc-search-help-text"<?php endif; ?>>
+				<input type="text" id="primoQuery" name="query"  value="" class="form-control" maxlength="400" <?php if ( ! empty( $attributes['helpText'] ) ) : ?> aria-describedby="lmc-search-help-text"<?php endif; ?>>
 				<input id="lmc-search-button" type="submit" value="<?php esc_attr_e( 'Search', 'lmc-search-plugin' ); ?>" class="btn btn-primary">
 			</div>
 		</div>
